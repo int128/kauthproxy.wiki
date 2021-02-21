@@ -1,1 +1,1 @@
-Welcome to the kauthproxy wiki!
+![screenshot](refs/pull/180/merge/screenshot.png)
