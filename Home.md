@@ -1,1 +1,1 @@
-![screenshot](refs/pull/180/merge/screenshot.png)
+![screenshot](refs/heads/master/screenshot.png)
